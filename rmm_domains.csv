@@ -1,0 +1,294 @@
+rmm_tool,domains
+Echoware,
+Jump Desktop,"*.jumpdesktop.com, jumpdesktop.com, jumpto.me, *.jumpto.me"
+Laplink Everywhere,"everywhere.laplink.com, le.laplink.com, atled.syspectr.com"
+Chrome SSH Extension,
+Visual Studio Dev Tunnel,"global.rel.tunnels.api.visualstudio.com, *.rel.tunnels.api.visualstudio.com, *.devtunnels.ms"
+MEGAsync,
+Neturo,neturo.uplus.co.kr
+NoteOn-desktop sharing,
+Any Support,*.anysupport.net
+ITSupport247 (ConnectWise),*.itsupport247.net
+Senso.cloud,"*.senso.cloud, senso.cloud"
+LabTech RMM (Now ConnectWise Automate),connectwise.com
+BeyondTrust,
+Synergy,user_managed
+ExtraPuTTY,
+ConnectWise,
+Guacamole,"user_managed, guacamole.apache.org"
+Adobe Connect,*.adobeconnect.com
+rdp2tcp,"user_managed, github.com/V-E-O/rdp2tcp"
+NetBird,"netbird.io, *.netbird.io, api.netbird.io, signal.netbird.io"
+Rocket Remote Desktop,
+Pulseway,pulseway.com
+KickIdler,"kickidler.com, my.kickidler.com"
+ScreenConnect,"control.connectwise.com, *.connectwise.com, *.screenconnect.com"
+FreeNX,
+LogMeIn rescue,"*.logmeinrescue.com, *.logmeinrescue.eu, logmeinrescue.com, rescue-list.*.logmein-gateway.com, rescue-data-cetner.logmein-gateway.com"
+QQ IM-remote assistance,"*.mdt.qq.com, *.desktop.qq.com, upload_data.qq.com, qq-messenger.en.softonic.com"
+Miradore,"gateway.miradore.com, *.miradore.com, miradore.com, gerwconline.blob.core.windows.net"
+DeskNets,
+Basecamp,basecamp.com
+GoTo Opener,
+X2Go,
+ISL Online,"*.islonline.com, *.islonline.net"
+Yandex.Disk,
+FixMe.it,"*.fixme.it, *.techinline.net, fixme.it, *set.me, *setme.net"
+DW Service,*.dwservice.net
+EMCO Remote Console,"user_managed, emcosoftware.com"
+Remote Utilities,*.internetid.ru
+MyGreenPC,*mygreenpc.com
+Impero Connect,imperosoftware.com
+Total Software Deployment,
+SpyAnywhere,"*.spytech-web.com, spyanywhere.com"
+SimpleHelp,"user_managed, simple-help.com, 51.255.19.178, 51.255.19.179"
+Microsoft RDP,
+SmartCode Web VNC,
+Bitvise SSH Server,
+Syncthing,
+RAdmin,radmin.com
+Terminals,
+NVDA (Non-Visual Desktop Access),"nvaccess.org, *.nvaccess.org"
+Addigy,"prod.addigy.com, grtmprod.addigy.com, agents.addigy.com"
+SunLogin,"sunlogin.oray.com, client.oray.net"
+WebRDP,"user_managed, github.com/Mikej81/WebRDP"
+Mouse Without Borders,
+Remobo,"user_managed, remobo.en.softonic.com"
+PSEXEC (Clone),user_managed
+Mocha VNC Lite,
+IntelliAdmin Remote Control,"user_managed, *.intelliadmin.com, intelliadmin.com/remote-control"
+Royal Apps,user_managed
+N-ABLE Remote Access Software,n-able.com
+Fortra,fortra.com
+PuTTY,
+SysAid,
+RustDesk,"rustdesk.com, user_managed, web.rustdesk.com, api.rustdesk.com, rs-ny.rustdesk.com"
+DeskShare,user_managed
+SuperOps,"*.superopsbeta.com, superops.ai, serv.superopsalpha.com, *.superops.ai, *.superopsalpha.com"
+Sophos-Remote Management System,"*.sophos.com, *.sophosupd.com, *.sophosupd.net, community.sophos.com/on-premise-endpoint/f/sophos-endpoint-software/5725/sophos-remote-management-system"
+AeroAdmin,"auth*.aeroadmin.com, aeroadmin.com"
+Netop Remote Control (Impero Connect),"*.connect.backdrop.cloud, *.netop.com"
+Duet Display,"*.duetdisplay.com, rdp.duetdisplay.com, duetdisplay.com, *.itagent.com, itagent.com"
+RemoteUtilities,remoteutilities.com
+Naverisk,"user_managed, naverisk.com"
+Iperius Remote,"*.iperiusremote.com, *.iperius.com, *.iperius-rs.com, iperiusremote.com"
+Chicken (of the VNC),
+RemotePass,remotepass.com
+GotoHTTP,"*.gotohttp.com, gotohttp.com"
+SmarTTY,
+Lite Manager,
+ScreenMeet,"*.screenmeet.com, *.scrn.mt"
+Centurion,centuriontech.com
+BeInSync,"*.beinsync.net, *.beinsync.com"
+Site24x7,"plus*.site24x7.com, plus*.site24x7.eu, plus*.site24x7.in, plus*.site24x7.cn, plus*.site24x7.net.au, site24x7.com/msp"
+GoToAssist,"goto.com, *.getgo.com, *.fastsupport.com, *.gotoassist.com, helpme.net, *.gotoassist.me, *.gotoassist.at, *.desktopstreaming.com, *.cdn.getgo.com"
+Netop Remote Control (aka Impero Connect),imperosoftware.com/impero-connect/
+Rapid7,"*.analytics.insight.rapid7.com, *.endpoint.ingress.rapid7.com"
+DesktopNow,*.nchuser.com
+eHorus,ehorus.com
+Xpra,
+Quick Assist,*.support.services.microsoft.com
+Syspectr,"atled.syspectr.com, app.syspectr.com"
+Level.io,"level.io, *.level.io"
+PSEXEC,user_managed
+Splashtop (Beta),splashtop.com
+ISL Light,islonline.com
+ServerEye,*.server-eye.de
+baramundi Management Suite,"*.baramundi.com, www.baramundi.com, docs.baramundi.com, isodownload.baramundi.com, *.baramundi.com"
+BeamYourScreen,"beamyourscreen.com, *.beamyourscreen.com"
+AnyViewer,"*.anyviewer.com, *.aomeisoftware.com"
+Chrome Remote Desktop,"*remotedesktop.google.com, *remotedesktop-pa.googleapis.com, remotedesktop.google.com, chromoting-client.talkgadget.google.com, chromoting-host.talkgadget.google.com, chromoting-oauth.talkgadget.google.com"
+DameWare,dameware.com
+Level,"level.io, builds.level.io, agents.level.io, online.level.io, downloads.io"
+Alpemix,"*.alpemix.com, *.teknopars.com"
+ITSupport247 (ConnectWise),"*.itsupport247.net, itsupport247.net"
+MioNet (Also known as WD Anywhere Access),
+Dev Tunnels (aka Visual Studio Dev Tunnel),learn.microsoft.com/en-us/azure/developer/dev-tunnels/overview
+GoToAssist Agent Desktop Console,
+ConnectWise Control,"live.screenconnect.com, control.connectwise.com"
+ESET Remote Administrator,"user_managed, eset.com/me/business/remote-management/remote-administrator/"
+Absolute (Computrace),"*search.namequery.com, *server.absolute.com"
+BeyondTrust (Bomgar),"*.beyondtrustcloud.com, *.bomgarcloud.com, bomgarcloud.com"
+OptiTune,"*.optitune.us, *.opti-tune.com"
+TurboMeeting,"user_managed, acceo.com/turbomeeting/"
+Encapto,encapto.com
+MultCloud,
+RemoteCall,"*.remotecall.com, *.startsupport.com, remotecall.com"
+I'm InTouch,"*.01com.com, 01com.com/imintouch-remote-pc-desktop"
+GoToMyPC,*.GoToMyPC.com
+N-Able Advanced Monitoring Agent,"*remote.management, *.logicnow.com, *systemmonitor.us, *systemmonitor.eu.com, *system-monitor.com, systemmonitor.us.cdn.cloudflare.net, *cloudbackup.management, *systemmonitor.co.uk, *.n-able.com, *.beanywhere.com , *.swi-tc.com"
+ezHelp,"*.ezhelp.co.kr, ezhelp.co.kr"
+RPort,"user_managed, rport.io"
+NinjaRMM,"*.ninjarmm.com, *.ninjaone.com, resources.ninjarmm.com, ninjaone.com, ninjarmm.net, *.ninjarmm.net, rmmservice.eu, *.rmmservice.eu, rmmservice.eu, *.rmmservice.eu, rmmservice.com.au, *.rmmservice.com.au, rmmservice.ca, *.rmmservice.ca, ninja-backup.com, *.ninja-backup.com"
+Solar-PuTTY,
+Remote Desktop Plus,donkz.nl
+Kabuto,"*.kabuto.io, repairtechsolutions.com/kabuto/"
+AweRay,"asapi*.aweray.net, client-api.aweray.com"
+Remcos,
+Kaseya (VSA),"deploy01.kaseya.com, *managedsupport.kaseya.net, *.kaseya.net, kaseya.com"
+Free Tools Launcher,
+Panorama9,"trusted.panorama9.com, changes.panorama9.com, panorama9.com"
+tmate,"tmate.io, *.tmate.io"
+RemotePC,"*.remotedesktop.com, *.remotepc.com, www.remotepc.com, remotepc.com"
+Royal Server,royalapps.com
+Pocket Cloud (Wyse),
+Goverlan,"user_managed, goverlan.com"
+Remmina,
+NinjaOne (formerly NinjaRMM),
+ngrok,"connect.ngrok-agent.com, connect.us.ngrok-agent.com, connect.eu.ngrok-agent.com, connect.ap.ngrok-agent.com, connect.au.ngrok-agent.com, connect.sa.ngrok-agent.com, connect.jp.ngrok-agent.com, connect.in.ngrok-agent.com, ngrok.com"
+AliWangWang-remote-control,wangwang.taobao.com
+Pilixo,"pilixo.com, download.pilixo.com, *.pilixo.com"
+Acronis Cyber Protect (Remotix),"cloud.acronis.com, agents*-cloud.acronis.com, gw.remotix.com, connect.acronis.com"
+Pocket Controller,soti.net/products/soti-pocket-controller
+Sorillus,"*.sorillus.com, sorillus.com"
+RDPView,"user_managed, systemmanager.ru/dntu.en/rdp_view.htm"
+Quest KACE Agent (formerly Dell KACE),"*.kace.com, www.quest.com/kace/"
+CrossLoop,"*.crossloop.com, crossloop.en.softonic.com"
+Remote.it,"auth.api.remote.it, api.remote.it, remote.it"
+Auvik,"*.my.auvik.com, *.auvik.com, auvik.com"
+MobaXterm,
+Xeox,"*.xeox.com, xeox.com"
+RemoteView,"*content.rview.com, *.rview.com, content.rview.com"
+PChelpware,
+RdClient,
+Free Ping Tool,
+Remote Manipulator System,"*.internetid.ru, rmansys.ru"
+Pandora RC (eHorus),portal.ehorus.com
+Ericom AccessNow,"user_managed, ericom.com"
+MeshCentral,"user_managed, meshcentral.com"
+NetLock RMM,
+Parallels Access,"*.parallels.com, parallels.com/products/ras/try"
+HelpU,"helpu.co.kr, *.helpu.co.kr"
+KiTTY,
+Devolutions Remote Desktop Manager,
+LogMeIn,"logmein-gateway.com, *.logmein.com, *.logmein.eu, logmeinrescue.com, *.logmeininc.com"
+DragonDisk,
+XRDP,
+MioNet (WD Anywhere Access),
+Royal TS,royalapps.com
+SuperPuTTY,
+N-Able Advanced Monitoring Agent,"*.beanywhere.com , systemmonitor.co.uk, *system-monitor.com, cloudbackup.management, *systemmonitor.co.uk, n-able.com, systemmonitor.us, *systemmonitor.eu.com, *.logicnow.com, *.swi-tc.com, *remote.management, systemmonitor.us.cdn.cloudflare.net, *cloudbackup.management, remote.management, logicnow.com, system-monitor.com, *systemmonitor.us, systemmonitor.eu.com, *.n-able.com"
+Tailscale,"*.tailscale.com, *.tailscale.io, tailscale.com"
+UltraVNC,"ultravnc.com, user_managed"
+Bluetrait,"bluetrait.io, *.bluetrait.io"
+ManageEngine ServiceDesk Plus,"*.manageengine.com, manageengine.com"
+BeAnyWhere,"beanywhere.en.uptodown.com/windows, beanywhere.com"
+Microsoft Quick Assist,"user_managed, *.support.services.microsoft.com"
+Remote Ripple,
+VNC Connect,
+Seetrol,seetrol.co.kr
+SecureCRT,
+HelpBeam,helpbeam.software.informer.com
+Ammyy Admin,"ammyy.com, *ammyy.com, 136.243.104.235, 136.243.104.242, 136.243.18.122"
+JollysFastVNC,
+pcAnywhere,user_managed
+CruzControl,
+NoMachine,"user_managed, nomachine.com"
+Insync,
+Gorelo RMM,"app.gorelo.io, gorelo-rmm.azurewebsites.net, gw.usw.gorelo.tech, lr.rmm.pod1.usw.gorelo.tech, public.rmm.pod1.usw.gorelo.tech, r1.rmm.uw.gorelo.tech, sr.rmm.pod1.usw.gorelo.tech"
+LabTeach (Connectwise Automate),
+S3 Browser,
+HopToDesk,"hoptodesk.com, api.hoptodesk.com, signal.hoptodesk.com, turn.hoptodesk.com, download.hoptodesk.com, www.hoptodesk.com"
+GatherPlace-desktop sharing,"*.gatherplace.com, *.gatherplace.net, gatherplace.com"
+Syncro,"kabuto.io, *.syncromsp.com, *.syncroapi.com, syncromsp.com, servably.com, ld.aurelius.host, app.kabuto.io , *.kabutoservices.com, repairshopr.com, kabutoservices.com, attachments.servably.com"
+Onionshare,
+GoToAssist (GoTo Resolve),
+SkyFex,"skyfex.com, deskroll.com, *.deskroll.com"
+OCS inventory,"user_managed, ocsinventory-ng.org"
+RES Automation Manager,"user_managed, ivanti.com/"
+rdpwrap,"user_managed, github.com/stascorp/rdpwrap"
+Parsec,"parsec.app, parsec.gg, *.parsec.app"
+CrossTec Remote Control,"user_managed, crosstecsoftware.com/remotecontrol"
+Supremo,*.supremocontrol.com
+NetSupport Manager,"geo.netsupportsoftware.com, netsupportmanager.com, *.netsupportmanager.com"
+Jump Cloud,"*.api.jumpcloud.com, *.assist.jumpcloud.com"
+Distant Desktop,"*.distantdesktop.com, *signalserver.xyz"
+TeamViewer,"*.teamviewer.com, router15.teamviewer.com, client.teamviewer.com, taf.teamviewer.com"
+Remote Desktop Manager (Devolutions),
+ZeroTier,"zerotier.com, *.zerotier.com"
+RunSmart,runsmart.io
+WebEx (Remote Access),
+FleetDeck.io,"*.fleetdeck.io, fleetdeck.io, agentmqtt.fleetdeck.io, checkip.zmazonaws.com"
+Pcnow,au.pcmag.com/utilities/21470/webex-pcnow
+MSP360,"*.cloudberrylab.com, *.msp360.com, *.mspbackups.com, msp360.com"
+PuTTY Tray,
+Tanium Deploy,tanium.com/products/tanium-deploy
+PDQ Connect,"app.pdq.com, cfcdn.pdq.com, pdqinstallers.*.r2.cloudflarestorage.com"
+Barracuda,"*.islonline.net, rmm.barracudamsp.com, barracudamsp.com"
+Koofr,
+ShowMyPC,"*.showmypc.com, showmypc.com"
+Aspia,https://github.com/dchapyshev/aspia
+FreeRDP,
+Itarian,"mdmsupport.comodo.com, *.itsm-us1.comodo.com, *.cmdm.comodo.com, remoteaccess.itarian.com, servicedesk.itarian.com"
+iDrive,"idrive.com, *.idrive.com, api.idrive.com"
+TeleDesktop,"user_managed, tele-desk.com"
+CloudFlare Tunnel,cloudflare.com/products/tunnel/
+Splashtop Remote,"splashtop.com, *.api.splashtop.com, *.relay.splashtop.com, *.api.splashtop.eu"
+mRemoteNG,"user_managed, mremoteng.org"
+Anyplace Control,anyplace-control.com
+Netreo,"charon.netreo.net, activation.netreo.net, *.api.netreo.com, netreo.com"
+WinSCP,
+Mikogo,"*.real-time-collaboration.com, *.mikogo4.com, *.mikogo.com, mikogo.com"
+Tactical RMM,"login.tailscale.com, login.tailscale.com, docs.tacticalrmm.com"
+Comodo RMM,"*.itsm-us1.comodo.com, *mdmsupport.comodo.com, one.comodo.com"
+Ivanti Remote Control,*.ivanticloud.com
+ImmyBot,"*.immy.bot, immy.bot"
+Manage Engine (Desktop Central),"desktopcentral.manageengine.com, desktopcentral.manageengine.com.eu, desktopcentral.manageengine.cn, *.dms.zoho.com, *.dms.zoho.com.eu, *.-dms.zoho.com.cn"
+Access Remote PC,
+mstsc,
+Tanium,"cloud.tanium.com, *.cloud.tanium.com"
+NetSupport Manager,"*.netsupportmanager.com, netsupportmanager.com"
+Duplicati,
+ZOC,
+Level.io,"level.io, *.level.io"
+Splashtop,*.splashtop.com
+Pocket Controller (Soti Xsight),*soti.net
+Connectwise Automate (LabTech),*.hostedrmm.com
+RuDesktop,"*.rudesktop.ru, rudesktop.ru"
+MyIVO,myivo-server.software.informer.com
+Veyon,
+CentraStage (Now Datto),"*.rmm.datto.com, *cc.centrastage.net, datto.com/au/products/rmm/"
+Pcvisit,"*.pcvisit.de, pcvisit.de"
+Action1,"*.action1.com, a1-backend-packages.s3.amazonaws.com"
+Instant Housecall,"*.instanthousecall.com, *.instanthousecall.net, instanthousecall.com, secure.instanthousecall.com"
+ManageEngine RMM Central,manageengine.com/remote-monitoring-management/
+KHelpDesk,*.khelpdesk.com.br
+UltraViewer,"*.ultraviewer.net, ultraviewer.net"
+Apple Remote Desktop,user_managed
+Instant Housecall,"*.instanthousecall.com, secure.instanthousecall.com, *.instanthousecall.net, instanthousecall.com"
+AnyDesk,"boot.net.anydesk.com, relay-[a-f0-9]{8}.net.anydesk.com:443, *.anydesk.com"
+Ultra VNC,
+Laplink Gold,"user_managed, wen.laplink.com/product/laplink-gold"
+FastViewer,"*.fastviewer.com, fastviewer.com"
+LiteManager,"*.litemanager.ru, *.litemanager.com, litemanager.com"
+TightVNC,"user_managed, tightvnc.com"
+RealVNC,
+Electric AI (Kaseya),electric.ai
+Netviewer (GoToMeet),
+Weezo,"*.weezo.me, weezo.net, *.weezo.net, weezo.en.softonic.com"
+ManageEngine,
+GetScreen,"getscreen.me, GetScreen.me, *.getscreen.me"
+Netviewer,download.cnet.com/Net-Viewer/3000-2370_4-10034828.html
+Microsoft TSC,
+NordLocker,
+Zoho Assist,"*.zoho.com.au, *.zohoassist.jp, assist.zoho.com, zoho.com/assist/, *.zoho.in, downloads.zohodl.com.cn, *.zohoassist.com, downloads.zohocdn.com, gateway.zohoassist.com, *.zohoassist.com.cn, *.zoho.com.cn, *.zoho.com, *.zoho.eu"
+DeskDay,"deskday.ai, app.deskday.ai"
+TigerVNC,user_managed
+LANDesk,"*.ivanticloud.com, *.ivanti.com, ivanti.com"
+HeartbeatRM,"*.heartbeatrm.com, heartbeatrm.com"
+247ithelp.com (ConnectWise),*.247ithelp.com
+Zabbix Agent,"user_managed, zabbix.com"
+SimpleHelp,"user_managed, simple-help.com"
+Atera,"pubsub.atera.com, pubsub.pubnub.com, agentreporting.atera.com, getalphacontrol.com, app.atera.com, agenthb.atera.com, packagesstore.blob.core.windows.net, ps.pndsn.com, agent-api.atera.com, agentreportingstore.blob.core.windows.net, atera-agent-heartbeat.servicebus.windows.net, ps.atera.com, atera.pubnubapi.com, appcdn.atera.com"
+Bitvise SSH Client,
+VNC,"user_managed, realvnc.com/en/connect/download/vnc"
+Ericom Connect,"user_managed, ericom.com"
+Netop,
+Remmon,
+RDCMan,
+ToDesk,"todesk.com, *.todesk.com, *.todesk.com, todesktop.com"
+NTR Remote,*.ntrsupport.com
+Domotz,"*.domotz.co, domotz.com, *cell-1.domotz.com"
+Xshell,
+ISL Online,"*.islonline.com, *.islonline.net"
+SmartFTP,
